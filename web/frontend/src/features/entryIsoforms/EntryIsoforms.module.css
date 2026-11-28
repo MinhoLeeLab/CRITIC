@@ -1,0 +1,313 @@
+.content {
+  padding: 24px var(--gutter) 40px;
+}
+.inner {
+  max-width: var(--container-portal);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.trackPanel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.trackHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.direction {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: var(--fs-caption);
+  color: var(--ink-3);
+}
+.direction span {
+  font-family: var(--font-mono);
+}
+.axis {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  color: var(--ink-4);
+  padding-left: 132px;
+}
+.trackRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.trackLabel {
+  flex: none;
+  width: 120px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.track {
+  flex: 1 1 auto;
+  position: relative;
+  height: 24px;
+  min-width: 0;
+}
+.trackLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 11px;
+  height: 2px;
+  background: var(--line-strong);
+}
+.exon {
+  position: absolute;
+  top: 3px;
+  height: 18px;
+  border-radius: var(--radius);
+  background: #9db4fa;
+}
+.selectedExon {
+  background: var(--brand);
+}
+.trackNote {
+  font-size: var(--fs-label);
+  color: var(--ink-4);
+  padding-left: 132px;
+}
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+.toolbar select {
+  height: 40px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  font-size: var(--fs-small);
+  padding: 0 10px;
+  background: var(--surface);
+  max-width: 100%;
+}
+.toolbar label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-small);
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+.toolbar input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--brand);
+  margin: 0;
+}
+.total {
+  font-size: 18px;
+  font-weight: 700;
+}
+.tableWrap {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow-x: auto;
+  position: relative;
+  min-width: 0;
+}
+.table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: var(--fs-small);
+}
+.interactionTable {
+  min-width: 1040px;
+}
+.table thead {
+  background: var(--surface-3);
+  text-align: left;
+}
+.table th {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-label);
+  color: var(--ink-3);
+  font-weight: 700;
+}
+.table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #eef0f3;
+}
+.table td:first-child {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.numeric {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.short {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--radius-chip);
+  background: var(--warn-bg);
+  color: var(--warn-fg);
+  margin-left: 6px;
+}
+.sequence {
+  white-space: nowrap;
+}
+.sequence button,
+.showAll {
+  color: var(--brand);
+  font-weight: 600 !important;
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: var(--fs-caption);
+  flex-wrap: wrap;
+}
+.pagination button {
+  color: var(--brand);
+}
+.interactions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+  min-width: 0;
+}
+.interactionHeading {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.interactionHeading h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+.evidenceChoices {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.evidenceChoices button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-chip);
+  font-size: var(--fs-small) !important;
+  font-weight: 600 !important;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+}
+.evidenceChoices .active {
+  border: 0;
+  background: var(--ink);
+  color: var(--surface);
+}
+.evidenceLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.marker {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-small);
+  flex: none;
+  box-sizing: border-box;
+}
+.predicted {
+  background: var(--ev-predicted);
+  border: 2px solid var(--ev-predicted);
+}
+.ago {
+  background: var(--ev-ago);
+  border: 2px solid var(--ev-ago);
+}
+.chimeric {
+  background: var(--ev-chimeric);
+  border: 2px solid var(--ev-chimeric);
+}
+.nonBsj {
+  background: var(--surface);
+  border: 2px solid var(--ev-chimeric);
+}
+@media (max-width: 640px) {
+  .trackLabel {
+    width: 70px;
+  }
+  .axis,
+  .trackNote {
+    padding-left: 82px;
+  }
+  .tableWrap {
+    max-width: 100%;
+  }
+  .axis {
+    font-size: 10px;
+    gap: 6px;
+  }
+}
+.evidenceChoices button > span:last-child {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  opacity: 0.8;
+}
+.interactionTable td:nth-child(5) {
+  color: var(--ink-2);
+}
+
+.trackScroll {
+  overflow-x: auto;
+}
+.gap {
+  position: absolute;
+  top: 4px;
+  font-size: 11px;
+  color: var(--ink-4);
+  text-align: center;
+  background: #fff;
+}
+.exon {
+  background: var(--brand);
+  min-width: 0;
+}
+
+.trackLabel {
+  width: 120px;
+}
+.axis {
+  padding-left: 132px;
+}

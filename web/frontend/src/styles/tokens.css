@@ -1,0 +1,66 @@
+:root {
+  /* Type */
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, monospace; /* IDs, coordinates, sequences, file names */
+  --fs-wordmark: clamp(
+    88px,
+    13vw,
+    184px
+  ); /* home hero "CRITIC", weight 900, letter-spacing -0.045em */
+  --fs-h1: 34px; /* portal page titles */
+  --fs-h2: clamp(
+    28px,
+    3vw,
+    40px
+  ); /* home section titles, weight 800, letter-spacing -0.035em */
+  --fs-h3: clamp(26px, 2.6vw, 34px); /* home feature titles */
+  --fs-body: 15px; /* portal pages; home body 16–18px */
+  --fs-small: 14px;
+  --fs-caption: 13px;
+  --fs-label: 12px; /* table headers, filter legends */
+
+  /* Colour: neutrals */
+  --ink: #14171f; /* text, primary buttons, rules under headers */
+  --ink-2: #374151;
+  --ink-3: #4b5563; /* secondary text */
+  --ink-4: #6b7280; /* captions (passes 4.5:1 on white) */
+  --line: #e6e8ec; /* borders, table rules */
+  --line-strong: #d7dce3; /* inputs, panels */
+  --surface: #ffffff;
+  --surface-2: #f5f7fa; /* portal page background */
+  --surface-3: #fafbfc; /* table header rows */
+  --night: #0e1116; /* home stats band, footer */
+
+  /* Colour: brand */
+  --brand: #2457f5; /* links, selection, primary action on portal pages */
+  --brand-strong: #1a3fbf; /* hover, text on --brand-weak */
+  --brand-weak: #eef2ff;
+  --brand-tint: #f5f8ff; /* selected rows */
+
+  /* Colour: evidence types — always pair with a text label */
+  --ev-predicted: #c3cad4; /* predicted-only (lightest) */
+  --ev-ago: #2457f5; /* AGO-CLIP-supported (darkest) */
+  --ev-chimeric: #ea7a2f; /* chimeric read: filled = BSJ-supported, outlined = non-BSJ */
+  --ev-chimeric-text: #8a3b0a;
+  --ev-chimeric-weak: #fff4ec;
+  --ev-mirna-target: #14171f; /* miRNA–target record */
+
+  /* Colour: status */
+  --ok-bg: #eaf7ee;
+  --ok-fg: #1e6b3a; /* mapping resolved */
+  --warn-bg: #fff4e5;
+  --warn-fg: #8a4b08; /* unresolved mapping, < 200 nt flag */
+
+  /* Shape: no corner above 4px, no pill shapes, no card shadows (dropdowns only) */
+  --radius-chip: 2px;
+  --radius-small: 3px;
+  --radius: 4px;
+  --shadow-dropdown: 0 18px 44px rgba(20, 23, 31, 0.14);
+
+  /* Layout */
+  --container-home: 1240px;
+  --container-portal: 1360px;
+  --gutter: 24px;
+  --touch: 44px; /* minimum hit target */
+}

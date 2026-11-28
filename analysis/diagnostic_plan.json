@@ -1,0 +1,40 @@
+{
+  "version": "mixing-diagnostics-v3",
+  "grid": [10, 50, 100],
+  "seeds": [101, 202],
+  "replicates_per_seed": 20,
+  "candidate_proposals_per_edge": 50,
+  "reference_proposals_per_edge": 100,
+  "lazy": 0.5,
+  "paired_mean_z_threshold": 3.0,
+  "ks_threshold_factor": 1.63,
+  "metrics": [
+    "T_main",
+    "T_restricted",
+    "original_retention_fraction",
+    "acceptance_nonlazy",
+    "acceptance_first_quarter",
+    "acceptance_last_quarter"
+  ],
+  "cross_length_comparison_metrics": [
+    "T_main",
+    "T_restricted",
+    "original_retention_fraction",
+    "acceptance_last_quarter"
+  ],
+  "cross_length_rule": "Compare endpoint overlap, edge retention and final-quarter acceptance across chain lengths. Whole-trajectory and first-quarter acceptance are screened only across seed blocks at the same chain length because their averaging windows change with chain length.",
+  "metrics_still_screened_within_length": [
+    "acceptance_nonlazy",
+    "acceptance_first_quarter"
+  ],
+  "selection_rule": "Candidate 50 passes the diagnostic screens only if every species/contact cross-length metric has abs paired mean drift <=3 paired SE (exact equality if SE=0) and empirical CDF distance <=1.63 sqrt(2/n), and every metric passes its seed-block screen. These are screens, not proof of mixing. Failures require a new predeclared longer or more precise diagnostic plan; never choose based on the biological P.",
+  "dependence_disclosure": "Replicate seeds exclude chain length. Candidate and reference runs share a random stream and are paired observations of the same chain at different lengths.",
+  "cdf_screen_interpretation": "CDF distance is a descriptive discrepancy against the fixed scale 1.63 sqrt(1/n1+1/n2). The paired samples do not support interpreting this screen as an independent two-sample Kolmogorov-Smirnov test or assigning it a P value.",
+  "seed_block_screen_interpretation": "Seed blocks use different random streams and are compared unpaired.",
+  "known_limits": [
+    "Forty restarts per condition give limited resolution and do not establish adequate mixing.",
+    "Constant series can arise from graph structure and are retained in the report.",
+    "Endpoint screens do not establish extreme-tail accuracy.",
+    "Acceptance-rate stability does not establish equilibration of the overlap statistic."
+  ]
+}

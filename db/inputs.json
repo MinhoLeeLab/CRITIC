@@ -1,0 +1,110 @@
+{
+  "profile": "source_files",
+  "catalog_order": "atlas_isoforms_sites_before_circbase",
+  "files": {
+    "atlas_human": {
+      "path": "human_bed_v3.0.txt",
+      "root": "data"
+    },
+    "atlas_sequence_human": {
+      "path": "human_sequence_v3.0.txt",
+      "root": "data"
+    },
+    "isoforms_human": {
+      "path": "isoform_human.csv",
+      "root": "data"
+    },
+    "sites_human": {
+      "path": "miRNA_binding_sites_in_circRNA_sequence.human.tsv",
+      "root": "data"
+    },
+    "circbase_human": {
+      "path": "hsa_hg19_circRNA.bed",
+      "root": "data"
+    },
+    "chain_human": {
+      "path": "hg19ToHg38.over.chain.gz",
+      "root": "reference"
+    },
+    "genome_human": {
+      "path": "GRCh38.primary_assembly.genome.fa",
+      "root": "reference",
+      "assembly": "GRCh38"
+    },
+    "tarbase_human": {
+      "path": "Homo_sapiens_TarBase-v9.tsv",
+      "root": "data"
+    },
+    "mirtarbase_human": {
+      "path": "hsa_MTI.csv",
+      "root": "data"
+    },
+    "atlas_mouse": {
+      "path": "mouse_bed_v3.0.txt",
+      "root": "data"
+    },
+    "atlas_sequence_mouse": {
+      "path": "mouse_sequence_v3.0.txt",
+      "root": "data"
+    },
+    "isoforms_mouse": {
+      "path": "isoform_mouse.csv",
+      "root": "data"
+    },
+    "sites_mouse": {
+      "path": "miRNA_binding_sites_in_circRNA_sequence.mouse.tsv",
+      "root": "data"
+    },
+    "circbase_mouse": {
+      "path": "mmu_mm9_circRNA.bed",
+      "root": "data"
+    },
+    "chain_mouse": {
+      "path": "mm9ToMm10.over.chain.gz",
+      "root": "reference"
+    },
+    "genome_mouse": {
+      "path": "GRCm38.primary_assembly.genome.fa",
+      "root": "reference",
+      "assembly": "GRCm38"
+    },
+    "tarbase_mouse": {
+      "path": "Mus_musculus_TarBase-v9.tsv",
+      "root": "data"
+    },
+    "mirtarbase_mouse": {
+      "path": "mmu_MTI.csv",
+      "root": "data"
+    },
+    "circtarget": {
+      "path": "all.txt",
+      "root": "data"
+    },
+    "circbase_sequence_human": {
+      "path": "human_hg19_circRNAs_putative_spliced_sequence.fa",
+      "root": "data"
+    },
+    "annotation_human": {
+      "path": "gencode.v49.primary_assembly.basic.annotation.gtf",
+      "root": "reference"
+    },
+    "mouse_accession_map": {
+      "root": "data",
+      "path": "mm9_circID_to_name.txt"
+    },
+    "catalog_unresolved_snapshot": {
+      "path": "unresolved_catalog_snapshot.tsv",
+      "root": "data"
+    },
+    "historical_accession_mapping": {
+      "root": "data",
+      "path": "historical_accession_mapping.tsv"
+    },
+    "exact_reassignments": {
+      "path": "exact_reassignments.tsv",
+      "root": "data"
+    }
+  },
+  "target_scope": "B_protein_coding",
+  "contact_category_mode": "source_annotation"
+}

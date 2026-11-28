@@ -1,0 +1,7 @@
+{
+  "N": 1000,
+  "base_seed": 1,
+  "lazy": 0.5,
+  "mixing_plan": "diagnostic_plan.json",
+  "proposals_per_edge": 50
+}
