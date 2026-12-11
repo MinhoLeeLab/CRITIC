@@ -33,4 +33,4 @@ Dependency specifications:
 
 ## Contact
 
-hambokk1219@dgu.ac.kr
+MinhoLee@dgu.edu
